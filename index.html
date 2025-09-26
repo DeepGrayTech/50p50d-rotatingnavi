@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <!-- font font-awesome officlial css is not working, google and find the cdn -->
+    <link rel="stylesheet" href="style.css" />
+    <title>Rotating Navi</title>
+  </head>
+  <body>
+    <!-- 网页架构 -->
+    <!-- body -->
+    <!--  container -->
+    <!--    circle -->
+    <!--      circle-btn -->
+    <!--    content -->
+    <!--    nav -->
+    <div class="container">
+      <div class="circle">
+        <div class="circle-btn">
+          <button>
+            <i class="fa fa-times fa-2x" aria-hidden="true" id="cl"></i>
+          </button>
+          <button>
+            <i class="fa fa-bars fa-2x" aria-hidden="true" id="menu"></i>
+          </button>
+        </div>
+      </div>
+      <div class="content">
+        <h1>Amazing Article</h1>
+        <small>Florin Pop</small>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt eius
+          veniam ipsam omnis voluptates, aut dolores asperiores explicabo
+          veritatis provident ea labore consectetur voluptas. Excepturi nam
+          aliquam facere? Architecto, odio.
+        </p>
+        <h3>My Dog</h3>
+        <img
+          src="https://images.unsplash.com/photo-1507146426996-ef05306b995a?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=2100&q=80"
+          alt=""
+        />
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam
+          dolores tenetur provident! Minus cumque doloribus obcaecati laborum
+          pariatur dignissimos nesciunt odit perferendis commodi tempora
+          architecto quibusdam ex, nulla alias. Necessitatibus!
+        </p>
+      </div>
+      <div class="nav">
+          <ul>
+            <li id="home">
+              <i class="fa fa-home" aria-hidden="true"></i>
+              HOME
+            </li>
+            <li id="about">
+              <i class="fa fa-user" aria-hidden="true"></i>
+              ABOUT
+            </li>
+            <li id="contact">
+              <i class="fa fa-envelope" aria-hidden="true"></i>
+              CONTACT
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

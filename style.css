@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #333;
+}
+
+.container {
+  background-color: #333;
+}
+
+.content {
+  /* padding */
+  padding-top: 100px;
+  padding-bottom: 50px;
+  padding-left: 50px;
+  padding-right: 50px;
+  font-family: Lato, sans-serif;
+  background-color: white;
+  width: 100vw;
+}
+
+.content img {
+  max-width: 100%;
+  margin: 15px 0px;
+}
+
+small {
+  margin: 0;
+  font-style: italic;
+  color: #555;
+  font-size: smaller;
+}
+
+h1 {
+  margin: 0;
+}
+
+p {
+  font-size: 16px;
+  margin: 16px 0px;
+}
+
+.circle {
+  background-color: #ff7979;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  position: absolute;
+  top: -100px;
+  left: -100px;
+  z-index: 2;
+}
+
+.circle-btn {
+  position: absolute;
+  top: 75%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  gap: 70px;
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  cursor: pointer;
+  background-color: #ff7979;
+  color: white;
+  border: none;
+  margin: 0;
+}
+
+.nav {
+  color: white;
+  position: absolute;
+  top: 450px;
+  left: -100px;
+}
+
+i {
+  color: white;
+}
+ul li {
+  list-style: none;
+  font-size: 16px;
+  margin: 40px 0px;
+}
+
+.circle-CCW-animation {
+  transform: rotate(-90deg);
+  transition: transform 0.5s ease-in-out;
+}
+
+.circle-CW-animation {
+  transform: rotate(0deg);
+  transition: transform 0.5s ease-in-out;
+}
+
+.content-CCW-animation {
+  transform-origin: 0 0;
+  transform: rotate(-15deg);
+  transition: transform 0.5s ease-in-out;
+}
+
+.content-CW-animation {
+  transform-origin: 0 0;
+  transform: rotate(0deg);
+  transition: transform 0.5s ease-in-out;
+}
+
+.nav-move-in-30 {
+  transform: translateX(130px);
+  transition: transform 0.5s ease-in-out;
+  transition-delay: 0.3s;
+}
+
+.nav-move-in-40 {
+  transform: translateX(140px);
+  transition: transform 0.5s ease-in-out;
+  transition-delay: 0.4s;
+}
+
+.nav-move-in-50 {
+  transform: translateX(150px);
+  transition: transform 0.5s ease-in-out;
+  transition-delay: 0.5s;
+}
+
+.nav-move-out {
+  transform: translateX(-100px);
+  transition: transform 0.5s ease-in-out;
+}
